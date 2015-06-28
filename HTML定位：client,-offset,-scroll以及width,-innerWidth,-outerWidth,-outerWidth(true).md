@@ -17,3 +17,5 @@
  * scrollHeight: 元素内文内容的高度，包含可滚动内容。(若无法滚动，则和clientHeight一样）
  * scrollLeft: 返回元素滚动水瓶座标。
  * scrollTop: 返回元素滚动垂直座标。
+
+* ref: http://blog.csdn.net/xuantian868/article/details/3116442
