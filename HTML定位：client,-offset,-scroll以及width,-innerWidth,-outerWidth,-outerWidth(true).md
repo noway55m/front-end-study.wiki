@@ -1,9 +1,10 @@
 ![HTML 定位图](http://images.cnblogs.com/cnblogs_com/panjun-donet/dhtmopos.gif)
 
 * css content:
-  * style.width: 元素宽度。(不包含：padding, border and scrollbar)
-  * style.height: 元素高度。(不包含：padding, border and scrollbar)
-
+  * style.width: 元素宽度，回传"XXpx"。(不包含：padding, border and scrollbar)
+  * style.height: 元素高度"XXpx"。(不包含：padding, border and scrollbar)
+  * style.pixelLeft: 一样，但回传整数值。(只能处理单位是pixel)
+  * style.posLeft: 一样，但回传整数值。(能处理不同单位)
 * client:
   * clientWidth: 元素可视宽度(不包含元素的border和滚动条)
   * clientHeight: 元素可视高度(不包含元素的border和滚动条)
