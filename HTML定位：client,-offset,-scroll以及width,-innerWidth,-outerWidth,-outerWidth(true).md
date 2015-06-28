@@ -1,9 +1,19 @@
 ![HTML 定位图](http://images.cnblogs.com/cnblogs_com/panjun-donet/dhtmopos.gif)
 
-* clinet:
-
-
+* client:
+  * clientWidth: 元素可视宽度(不包含元素的border和滚动条)
+  * clientHeight: 元素可视高度(不包含元素的border和滚动条)
+  * clientLeft: 与元素border一样，若元素未设定border则为0。
+  * clientTop: 与元素border一样，若元素未设定border则为0。
+----------
 * offset:
-
-
+ * offsetWidth: 元素的可见宽度(包含：border和scroll bar)
+ * offsetHeight: 元素的可见高度(包含：border和scroll bar)
+ * offsetLeft: 元素相对于父元素(offsetParent)的水平位移。(从父元素的内部content开始，不包含border。) 
+ * offsetTop: 元素相对于父元素(offset parent)的垂直位移。(从父元素的内部content开始，不包含border。）
+----------
 * scroll:
+ * scrollWidth: 元素内文内的宽度，包含可滚动内容。(若无法滚动，则和clientWidth一样)
+ * scrollHeight: 元素内文内容的高度，包含可滚动内容。(若无法滚动，则和clientHeight一样）
+ * scrollLeft: 返回元素滚动水瓶座标。
+ * scrollTop: 返回元素滚动垂直座标。
