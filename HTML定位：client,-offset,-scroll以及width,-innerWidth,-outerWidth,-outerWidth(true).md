@@ -11,6 +11,9 @@
  * offsetHeight: 元素的可见高度(包含：border和scroll bar)
  * offsetLeft: 元素相对于父元素(offsetParent)的水平位移。(从父元素的内部content开始，不包含border。) 
  * offsetTop: 元素相对于父元素(offset parent)的垂直位移。(从父元素的内部content开始，不包含border。）
+   ** offsetTop 返回的是数字，而 style.top 返回的是字符串，除了数字外还带有单位：px。
+   ** offsetTop 只读，而 style.top 可读写。
+   ** 如果没有给 HTML 元素指定过 top 样式，则 style.top 返回的是空字符串。
 ----------
 * scroll:
  * scrollWidth: 元素内文内的宽度，包含可滚动内容。(若无法滚动，则和clientWidth一样)
