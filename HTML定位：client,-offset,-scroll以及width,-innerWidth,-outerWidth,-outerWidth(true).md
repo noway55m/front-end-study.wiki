@@ -1,8 +1,8 @@
 ![HTML 定位图](http://images.cnblogs.com/cnblogs_com/panjun-donet/dhtmopos.gif)
 
-* pure content:
-  * width: 元素宽度。(不包含：padding, border and scrollbar)
-  * height: 元素高度。(不包含：padding, border and scrollbar)
+* css content:
+  * style.width: 元素宽度。(不包含：padding, border and scrollbar)
+  * style.height: 元素高度。(不包含：padding, border and scrollbar)
 
 * client:
   * clientWidth: 元素可视宽度(不包含元素的border和滚动条)
